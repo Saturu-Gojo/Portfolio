@@ -1,7 +1,33 @@
-import React from 'react';
-
 const Projects = () => {
   const projects = [
+    {
+      title: "Bank Transaction System",
+      date: "Jun 2026",
+      bullets: [
+        "Designed an append-only double-entry ledger for fully traceable financial transactions.",
+        "Used MongoDB transactions and optimistic locking to keep balances consistent under concurrent transfers.",
+        "Added idempotency keys, JWT authentication with role-based access control, and rate limiting to make the REST APIs safe to retry and resistant to abuse.",
+        "Offloaded email notifications to a Redis-backed BullMQ queue; containerised with Docker and covered by a Jest test suite.",
+      ],
+      tech: "Node.js, Express.js, MongoDB, Redis, BullMQ, Docker, JWT",
+      github: "https://github.com/Saturu-Gojo",
+      githubLabel: "GitHub Profile →",
+      live: null,
+    },
+    {
+      title: "AI Risk Manager – Return Risk Scorer",
+      date: "May 2026",
+      bullets: [
+        "Cleaned and preprocessed 2 lakh (200,000+) raw e-commerce order records into a model-ready dataset for return-risk prediction.",
+        "Engineered customer, product, shipping and behavioural features with leakage-aware temporal splits to avoid training on future information.",
+        "Benchmarked Logistic Regression, Random Forest, XGBoost and LightGBM on held-out data using ROC-AUC, F1 and cost-sensitive metrics.",
+        "Added SHAP explanations and cost-sensitive threshold optimisation so merchants can make risk-based decisions; served predictions via FastAPI.",
+      ],
+      tech: "Python, Scikit-Learn, XGBoost, LightGBM, SHAP, FastAPI",
+      github: "https://github.com/Saturu-Gojo/AI-Risk-Manager---Return-Risk-Scorer",
+      githubLabel: "GitHub Repository →",
+      live: null,
+    },
     {
       title: "Agro-Hedging & Price Prediction Platform",
       date: "May 2026",
@@ -11,6 +37,7 @@ const Projects = () => {
       ],
       tech: "Python (Scikit-Learn/Pandas), Solidity, Ethereum, React, Node.js, MongoDB",
       github: "https://github.com/Saturu-Gojo/Hedging-Platform",
+      githubLabel: "GitHub Repository →",
       live: null,
     },
     {
@@ -22,6 +49,7 @@ const Projects = () => {
       ],
       tech: "React.js, Node.js, Gemini AI, Tailwind CSS, face-api.js",
       github: "https://github.com/Saturu-Gojo/Mood-Music-AI",
+      githubLabel: "GitHub Repository →",
       live: "https://mood-music-ai-3k2g.vercel.app/",
     },
   ];
@@ -53,7 +81,7 @@ const Projects = () => {
               </ul>
 
               <p className="mt-4 text-sm font-medium text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-slate-700/50 p-2 rounded">
-                **Tech Stack:** {project.tech}
+                <strong>Tech Stack:</strong> {project.tech}
               </p>
 
               <div className="flex gap-4 mt-4">
@@ -63,7 +91,7 @@ const Projects = () => {
                   rel="noopener noreferrer"
                   className="text-indigo-600 dark:text-indigo-400 hover:underline font-medium text-sm"
                 >
-                  GitHub Repository →
+                  {project.githubLabel}
                 </a>
                 {project.live && (
                   <a

@@ -7,18 +7,19 @@ A modern, responsive personal portfolio website built using **React + Vite + Tai
 
 📄 **Resume:**  
 👉 Available on the website  
-https://drive.google.com/file/d/1ABv3a1jRjl3iR81844iSkod6XjhefnPc/view?usp=drivesdk
+https://drive.google.com/file/d/1qCPACG6gldjzAT8QAvWcW1iLDz5DZlRL/view?usp=drivesdkk
 
 ---
 
 ## 👨‍💻 About Me
 
 Hi, I'm **Prashasth Singh**  
-Competitive Programmer • Frontend Developer • CSE Student  
+Software Engineer · Backend & AI/ML • Competitive Programmer • CSE Student  
 
-- 🏆 Knight on LeetCode (Rating 2039)
-- 💻 Codeforces Pupil
-- 🚀 Passionate about problem solving and building responsive web apps
+- 🏆 Knight on LeetCode (Peak Rating 2039, Biweekly Contest 152 Global Rank 245)
+- 💻 Codeforces Pupil (Peak Rating 1282)
+- 🏅 Smart India Hackathon 2025 Grand Finale Participant
+- 🚀 Passionate about transaction-safe backend systems, leakage-aware ML pipelines, and problem solving
 
 ---
 

@@ -21,11 +21,11 @@ export default function Hero() {
           </h1>
 
           <h3 className="text-2xl text-gray-700 dark:text-gray-400 mb-6">
-            Full-stack Developer
+            Software Engineer · Backend & AI/ML
           </h3>
 
           <p className="text-gray-600 dark:text-gray-400 mb-8">
-            Knight on LeetCode • React Developer • CSE Student at IET Lucknow
+            LeetCode Knight (2039) • SIH 2025 Grand Finalist • CSE at IET Lucknow
           </p>
 
           <div className="flex gap-4 flex-wrap">
@@ -34,7 +34,6 @@ export default function Hero() {
               href="#projects"
               className="bg-indigo-500 hover:bg-indigo-600 text-white px-6 py-3 rounded-lg transition"
             >
-              
               View Projects
             </a>
 
@@ -48,7 +47,18 @@ export default function Hero() {
             </a>
 
             <a
-              href="/resume.pdf"
+              href="https://github.com/Saturu-Gojo"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-gray-800 hover:bg-gray-900 text-white px-6 py-3 rounded-lg transition"
+            >
+              GitHub
+            </a>
+
+            <a
+              href="/resume2.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="bg-indigo-500 hover:bg-indigo-600 text-white px-6 py-3 rounded-lg transition"
             >
               Resume

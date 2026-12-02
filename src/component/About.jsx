@@ -9,12 +9,20 @@ const About = () => {
         About Me
       </h2>
 
-      <p className="text-gray-700 dark:text-gray-300 leading-relaxed max-w-3xl">
-        I am a Computer Science student at IET Lucknow passionate about
-        Data Structures, Algorithms, and modern web development.
-        I enjoy building fast, responsive interfaces and solving
-        complex problems through competitive programming.
-      </p>
+      <div className="space-y-4 text-gray-700 dark:text-gray-300 leading-relaxed max-w-3xl">
+        <p>
+          Software engineer and competitive programmer (LeetCode Knight, peak rating 2039)
+          with strong DSA fundamentals and hands-on experience building transaction-safe
+          backend systems and ML-powered applications. Built REST APIs with double-entry
+          ledgers, idempotency and concurrency control, plus leakage-aware ML pipelines
+          with explainability.
+        </p>
+        <p>
+          Currently pursuing a B.Tech. in Computer Science and Engineering at the
+          Institute of Engineering and Technology, Lucknow (CGPA: 8.1/10), and selected
+          for the Smart India Hackathon 2025 Software Edition Grand Finale.
+        </p>
+      </div>
     </section>
   )
 }
