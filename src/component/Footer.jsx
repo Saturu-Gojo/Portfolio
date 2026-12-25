@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="flex justify-center gap-6 mt-3">
 
         <a
-          href="https://github.com/Saturu-Gojo"
+          href="https://github.com/PrashasthSingh"
           target="_blank"
           rel="noopener noreferrer"
           className="hover:text-indigo-500"

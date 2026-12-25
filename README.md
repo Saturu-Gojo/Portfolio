@@ -6,10 +6,10 @@ I build backend services and compete in programming contests. My projects cover 
 
 ## Selected work
 
-- [Bank Transaction System](https://github.com/Saturu-Gojo/Backend-Ledger) — double-entry accounting, idempotent transfers and async notifications
-- [Concurrent Rate Limiter](https://github.com/Saturu-Gojo/Rate-Limiter) — Java, per-client locking and concurrency tests
-- [Return Risk Scorer](https://github.com/Saturu-Gojo/AI-Risk-Manager---Return-Risk-Scorer) — time-based validation and a FastAPI prediction service
-- [AI Shopping Agent](https://github.com/Saturu-Gojo/AI-E-Commerce-Shopping-Agent) — tool calling and order preparation
+- [Bank Transaction System](https://github.com/PrashasthSingh/Backend-Ledger) — double-entry accounting, idempotent transfers and async notifications
+- [Concurrent Rate Limiter](https://github.com/PrashasthSingh/Rate-Limiter) — Java, per-client locking and concurrency tests
+- [Return Risk Scorer](https://github.com/PrashasthSingh/AI-Risk-Manager---Return-Risk-Scorer) — time-based validation and a FastAPI prediction service
+- [AI Shopping Agent](https://github.com/PrashasthSingh/AI-E-Commerce-Shopping-Agent) — tool calling and order preparation
 
 ## Competitive programming
 
@@ -20,7 +20,7 @@ LeetCode Knight with a peak rating of 2039 and global rank 245 in Biweekly Conte
 Built with React, Vite and Tailwind CSS.
 
 ```sh
-git clone https://github.com/Saturu-Gojo/Portfolio.git
+git clone https://github.com/PrashasthSingh/Portfolio.git
 cd Portfolio
 npm install
 npm run dev

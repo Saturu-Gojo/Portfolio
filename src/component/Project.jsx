@@ -8,7 +8,7 @@ const Projects = () => {
         "Used idempotency keys to prevent duplicate transfers on retries and BullMQ to send email asynchronously. Tested the API with Jest."
       ],
       "tech": "Node.js, Express.js, MongoDB, Redis, BullMQ, Docker, JWT",
-      "github": "https://github.com/Saturu-Gojo/Backend-Ledger",
+      "github": "https://github.com/PrashasthSingh/Backend-Ledger",
       "live": "https://backend-ledger-8538.onrender.com/"
     },
     {
@@ -18,7 +18,7 @@ const Projects = () => {
         "In a concurrency stress test, 84 of 100 runs failed without synchronization. All 100 passed with per-client locking."
       ],
       "tech": "Java, ConcurrentHashMap, ExecutorService, CountDownLatch",
-      "github": "https://github.com/Saturu-Gojo/Rate-Limiter"
+      "github": "https://github.com/PrashasthSingh/Rate-Limiter"
     },
     {
       "title": "AI Risk Manager – Return Risk Scorer",
@@ -28,7 +28,7 @@ const Projects = () => {
         "Served return-risk scores and SHAP explanations through FastAPI. LightGBM achieved a held-out ROC-AUC of 0.5925."
       ],
       "tech": "Python, Scikit-Learn, XGBoost, LightGBM, SHAP, FastAPI",
-      "github": "https://github.com/Saturu-Gojo/AI-Risk-Manager---Return-Risk-Scorer",
+      "github": "https://github.com/PrashasthSingh/AI-Risk-Manager---Return-Risk-Scorer",
       "live": "https://ai-risk-manager-return-risk-scorer.onrender.com/"
     },
     {
@@ -38,7 +38,7 @@ const Projects = () => {
         "Separated intent parsing from policy checks and order drafting so each step could be inspected independently."
       ],
       "tech": "JavaScript, React, LLM tool calling, Razorpay test mode",
-      "github": "https://github.com/Saturu-Gojo/AI-E-Commerce-Shopping-Agent"
+      "github": "https://github.com/PrashasthSingh/AI-E-Commerce-Shopping-Agent"
     },
     {
       "title": "Agro-Hedging & Price Prediction Platform",
@@ -48,7 +48,7 @@ const Projects = () => {
         "Used Ethereum smart contracts to record agreements between farmers and buyers."
       ],
       "tech": "Python (Scikit-Learn/Pandas), Solidity, Ethereum, React, Node.js, MongoDB",
-      "github": "https://github.com/Saturu-Gojo/Hedging-Platform-Backend",
+      "github": "https://github.com/PrashasthSingh/Hedging-Platform-Backend",
       "live": null
     },
     {
@@ -59,7 +59,7 @@ const Projects = () => {
         "Built a Node.js endpoint that uses Gemini to recommend music based on the detected expression."
       ],
       "tech": "React.js, Node.js, Gemini AI, Tailwind CSS, face-api.js",
-      "github": "https://github.com/Saturu-Gojo/mood-music-ai",
+      "github": "https://github.com/PrashasthSingh/mood-music-ai",
       "live": "https://mood-music-ai-3k2g.vercel.app/"
     }
   ];
