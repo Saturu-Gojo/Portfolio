@@ -2,7 +2,7 @@ const Skills = () => {
   const skillCategories = [
     {
       category: "Languages",
-      items: ["C/C++", "JavaScript", "Python", "SQL"],
+      items: ["C/C++", "Java", "JavaScript", "Python", "SQL"],
     },
     {
       category: "Backend",
@@ -20,7 +20,7 @@ const Skills = () => {
       ],
     },
     {
-      category: "AI / ML",
+      category: "Applied AI",
       items: [
         "Scikit-Learn",
         "XGBoost",

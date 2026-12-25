@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="min-h-screen flex items-center
+    <section className="min-h-[80vh] pt-28 pb-14 flex items-center
       bg-gradient-to-br
       from-gray-100 via-white to-gray-200
       dark:from-slate-950 dark:via-slate-900 dark:to-slate-950">
@@ -21,18 +21,24 @@ export default function Hero() {
           </h1>
 
           <h3 className="text-2xl text-gray-700 dark:text-gray-400 mb-6">
-            Software Engineer · Backend & AI/ML
+            Backend Software Engineer
           </h3>
 
           <p className="text-gray-600 dark:text-gray-400 mb-8">
-            LeetCode Knight (2039) • SIH 2025 Grand Finalist • CSE at IET Lucknow
+            I build APIs that handle concurrent requests and safe retries. I also compete in programming contests and build AI tools for e-commerce.
+          </p>
+
+          <p className="text-sm font-medium text-indigo-700 dark:text-indigo-300 mb-6">
+            LeetCode Knight · Peak 2039 · Global rank 245 in Biweekly 152
+            <br />
+            SIH 2025 Grand Finalist · IET Lucknow · Class of 2027
           </p>
 
           <div className="flex gap-4 flex-wrap">
 
             <a
               href="#projects"
-              className="bg-indigo-500 hover:bg-indigo-600 text-white px-6 py-3 rounded-lg transition"
+              className="bg-indigo-700 hover:bg-indigo-800 text-white px-6 py-3 rounded-lg transition"
             >
               View Projects
             </a>
@@ -41,7 +47,7 @@ export default function Hero() {
               href="https://www.linkedin.com/in/prashasth-singh-059610358/"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-lg transition"
+              className="bg-blue-700 hover:bg-blue-800 text-white px-6 py-3 rounded-lg transition"
             >
               LinkedIn
             </a>
@@ -59,7 +65,7 @@ export default function Hero() {
               href="/resume2.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-indigo-500 hover:bg-indigo-600 text-white px-6 py-3 rounded-lg transition"
+              className="bg-indigo-700 hover:bg-indigo-800 text-white px-6 py-3 rounded-lg transition"
             >
               Resume
             </a>
@@ -78,7 +84,7 @@ export default function Hero() {
 
             <img
               src="/prashasthphoto2.jpeg"
-              alt="Profile"
+              alt="Prashasth Singh"
               className="relative w-72 h-72 object-cover rounded-full border-4 border-indigo-500 shadow-xl"
             />
 

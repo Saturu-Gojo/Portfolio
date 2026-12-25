@@ -1,64 +1,74 @@
 const Projects = () => {
   const projects = [
     {
-      title: "Bank Transaction System",
-      date: "Jun 2026",
-      bullets: [
-        "Designed an append-only double-entry ledger for fully traceable financial transactions.",
-        "Used MongoDB transactions and optimistic locking to keep balances consistent under concurrent transfers.",
-        "Added idempotency keys, JWT authentication with role-based access control, and rate limiting to make the REST APIs safe to retry and resistant to abuse.",
-        "Offloaded email notifications to a Redis-backed BullMQ queue; containerised with Docker and covered by a Jest test suite.",
+      "title": "Bank Transaction System",
+      "date": "Jun 2026",
+      "bullets": [
+        "Recorded both sides of each transfer in an append-only ledger. MongoDB transactions and version checks protect concurrent balance updates.",
+        "Used idempotency keys to prevent duplicate transfers on retries and BullMQ to send email asynchronously. Tested the API with Jest."
       ],
-      tech: "Node.js, Express.js, MongoDB, Redis, BullMQ, Docker, JWT",
-      github: "https://github.com/Saturu-Gojo",
-      githubLabel: "GitHub Profile →",
-      live: null,
+      "tech": "Node.js, Express.js, MongoDB, Redis, BullMQ, Docker, JWT",
+      "github": "https://github.com/Saturu-Gojo/Backend-Ledger",
+      "live": "https://backend-ledger-8538.onrender.com/"
     },
     {
-      title: "AI Risk Manager – Return Risk Scorer",
-      date: "May 2026",
-      bullets: [
-        "Cleaned and preprocessed 2 lakh (200,000+) raw e-commerce order records into a model-ready dataset for return-risk prediction.",
-        "Engineered customer, product, shipping and behavioural features with leakage-aware temporal splits to avoid training on future information.",
-        "Benchmarked Logistic Regression, Random Forest, XGBoost and LightGBM on held-out data using ROC-AUC, F1 and cost-sensitive metrics.",
-        "Added SHAP explanations and cost-sensitive threshold optimisation so merchants can make risk-based decisions; served predictions via FastAPI.",
+      "title": "Concurrent Rate Limiter",
+      "bullets": [
+        "Implemented sliding window and token bucket limits in Java. Per-client locks let unrelated clients proceed independently.",
+        "In a concurrency stress test, 84 of 100 runs failed without synchronization. All 100 passed with per-client locking."
       ],
-      tech: "Python, Scikit-Learn, XGBoost, LightGBM, SHAP, FastAPI",
-      github: "https://github.com/Saturu-Gojo/AI-Risk-Manager---Return-Risk-Scorer",
-      githubLabel: "GitHub Repository →",
-      live: null,
+      "tech": "Java, ConcurrentHashMap, ExecutorService, CountDownLatch",
+      "github": "https://github.com/Saturu-Gojo/Rate-Limiter"
     },
     {
-      title: "Agro-Hedging & Price Prediction Platform",
-      date: "May 2026",
-      bullets: [
-        "Developed a real-world hedging platform utilizing Machine Learning to predict Mandi prices by training models on multi-factor datasets including import/export trends, temperature, and seasonal weather patterns.",
-        "Integrated Blockchain technology to ensure transparent and immutable contract execution between farmers and buyers, mitigating financial risk through decentralized ledger records.",
+      "title": "AI Risk Manager – Return Risk Scorer",
+      "date": "May 2026",
+      "bullets": [
+        "Compared four models on 200,000 orders, splitting data by time so future orders could not influence earlier predictions.",
+        "Served return-risk scores and SHAP explanations through FastAPI. LightGBM achieved a held-out ROC-AUC of 0.5925."
       ],
-      tech: "Python (Scikit-Learn/Pandas), Solidity, Ethereum, React, Node.js, MongoDB",
-      github: "https://github.com/Saturu-Gojo/Hedging-Platform",
-      githubLabel: "GitHub Repository →",
-      live: null,
+      "tech": "Python, Scikit-Learn, XGBoost, LightGBM, SHAP, FastAPI",
+      "github": "https://github.com/Saturu-Gojo/AI-Risk-Manager---Return-Risk-Scorer",
+      "live": "https://ai-risk-manager-return-risk-scorer.onrender.com/"
     },
     {
-      title: "Mood-Music-AI",
-      date: "Apr 2026",
-      bullets: [
-        "Engineered a full-stack application utilizing face-api.js for neural network-based facial expression analysis to detect real-time emotional states.",
-        "Leveraged Google Gemini API to interpret detected moods and generate context-aware, personalized music recommendations through a Node.js backend.",
+      "title": "AI Shopping Agent",
+      "bullets": [
+        "Connected a language model to shopping tools for catalog searches and order preparation.",
+        "Separated intent parsing from policy checks and order drafting so each step could be inspected independently."
       ],
-      tech: "React.js, Node.js, Gemini AI, Tailwind CSS, face-api.js",
-      github: "https://github.com/Saturu-Gojo/Mood-Music-AI",
-      githubLabel: "GitHub Repository →",
-      live: "https://mood-music-ai-3k2g.vercel.app/",
+      "tech": "JavaScript, React, LLM tool calling, Razorpay test mode",
+      "github": "https://github.com/Saturu-Gojo/AI-E-Commerce-Shopping-Agent"
     },
+    {
+      "title": "Agro-Hedging & Price Prediction Platform",
+      "date": "May 2026",
+      "bullets": [
+        "Modelled mandi prices using trade data and seasonal weather patterns.",
+        "Used Ethereum smart contracts to record agreements between farmers and buyers."
+      ],
+      "tech": "Python (Scikit-Learn/Pandas), Solidity, Ethereum, React, Node.js, MongoDB",
+      "github": "https://github.com/Saturu-Gojo/Hedging-Platform-Backend",
+      "live": null
+    },
+    {
+      "title": "Mood-Music-AI",
+      "date": "Apr 2026",
+      "bullets": [
+        "Used face-api.js to classify facial expressions in the browser.",
+        "Built a Node.js endpoint that uses Gemini to recommend music based on the detected expression."
+      ],
+      "tech": "React.js, Node.js, Gemini AI, Tailwind CSS, face-api.js",
+      "github": "https://github.com/Saturu-Gojo/mood-music-ai",
+      "live": "https://mood-music-ai-3k2g.vercel.app/"
+    }
   ];
 
   return (
     <section id="projects" className="py-20 bg-gray-50 dark:bg-slate-900">
       <div className="max-w-6xl mx-auto px-6">
         <h2 className="text-3xl font-bold text-indigo-600 dark:text-indigo-400 mb-10">
-          Projects
+          Selected projects
         </h2>
 
         <div className="grid md:grid-cols-2 gap-8">
@@ -71,7 +81,7 @@ const Projects = () => {
                 <h3 className="text-xl font-semibold text-gray-800 dark:text-white">
                   {project.title}
                 </h3>
-                <span className="text-sm text-gray-500 shrink-0 ml-2">{project.date}</span>
+                {project.date && <span className="text-sm text-gray-500 shrink-0 ml-2">{project.date}</span>}
               </div>
 
               <ul className="text-gray-600 dark:text-gray-400 mt-2 list-disc list-outside ml-4 space-y-1 text-sm flex-1">
@@ -84,14 +94,14 @@ const Projects = () => {
                 <strong>Tech Stack:</strong> {project.tech}
               </p>
 
-              <div className="flex gap-4 mt-4">
+              <div className="flex flex-wrap gap-4 mt-4">
                 <a
                   href={project.github}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-indigo-600 dark:text-indigo-400 hover:underline font-medium text-sm"
                 >
-                  {project.githubLabel}
+                  View code →
                 </a>
                 {project.live && (
                   <a

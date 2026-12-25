@@ -11,16 +11,15 @@ const About = () => {
 
       <div className="space-y-4 text-gray-700 dark:text-gray-300 leading-relaxed max-w-3xl">
         <p>
-          Software engineer and competitive programmer (LeetCode Knight, peak rating 2039)
-          with strong DSA fundamentals and hands-on experience building transaction-safe
-          backend systems and ML-powered applications. Built REST APIs with double-entry
-          ledgers, idempotency and concurrency control, plus leakage-aware ML pipelines
-          with explainability.
+          I’m a Computer Science student at IET Lucknow, graduating in 2027.
+          Competitive programming taught me to look for edge cases. In my backend
+          projects, that means asking what happens when a transfer is retried
+          or two requests reach a rate limiter at the same time.
         </p>
         <p>
-          Currently pursuing a B.Tech. in Computer Science and Engineering at the
-          Institute of Engineering and Technology, Lucknow (CGPA: 8.1/10), and selected
-          for the Smart India Hackathon 2025 Software Edition Grand Finale.
+          During my internship at Hindalco, I connected a language model to shopping
+          tools. In a separate project, I built a FastAPI service that estimates
+          return risk and explains which factors influenced each prediction.
         </p>
       </div>
     </section>
