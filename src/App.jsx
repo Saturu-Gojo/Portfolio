@@ -16,11 +16,11 @@ function App() {
     <div className="bg-white dark:bg-slate-950 text-black dark:text-gray-200 min-h-screen">
       <Navbar />
       <Hero />
+      <Projects />
       <About />
       <Achievements />
       <Skills />
       <Experience />
-      <Projects />
       <Education />
       <Contact />
       <Footer />

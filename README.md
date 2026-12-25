@@ -1,68 +1,29 @@
-# 🌐 Personal Developer Portfolio
+# Prashasth Singh | Backend Software Engineer
 
-A modern, responsive personal portfolio website built using **React + Vite + Tailwind CSS** to showcase my projects, achievements, and skills.
+[Portfolio](https://portfolio-phi-rust-iz3ij62jks.vercel.app/) · [Resume](public/resume2.pdf)
 
-🔗 **Live Demo:**  
-👉 https://portfolio-phi-rust-iz3ij62jks.vercel.app/
+I build backend services and compete in programming contests. My projects cover concurrent requests, transaction safety and applied AI for e-commerce.
 
-📄 **Resume:**  
-👉 Available on the website  
-https://drive.google.com/file/d/1qCPACG6gldjzAT8QAvWcW1iLDz5DZlRL/view?usp=drivesdkk
+## Selected work
 
----
+- [Bank Transaction System](https://github.com/Saturu-Gojo/Backend-Ledger) — double-entry accounting, idempotent transfers and async notifications
+- [Concurrent Rate Limiter](https://github.com/Saturu-Gojo/Rate-Limiter) — Java, per-client locking and concurrency tests
+- [Return Risk Scorer](https://github.com/Saturu-Gojo/AI-Risk-Manager---Return-Risk-Scorer) — time-based validation and a FastAPI prediction service
+- [AI Shopping Agent](https://github.com/Saturu-Gojo/AI-E-Commerce-Shopping-Agent) — tool calling and order preparation
 
-## 👨‍💻 About Me
+## Competitive programming
 
-Hi, I'm **Prashasth Singh**  
-Software Engineer · Backend & AI/ML • Competitive Programmer • CSE Student  
+LeetCode Knight with a peak rating of 2039 and global rank 245 in Biweekly Contest 152. Codeforces Pupil with a peak rating of 1282. Smart India Hackathon 2025 grand finalist.
 
-- 🏆 Knight on LeetCode (Peak Rating 2039, Biweekly Contest 152 Global Rank 245)
-- 💻 Codeforces Pupil (Peak Rating 1282)
-- 🏅 Smart India Hackathon 2025 Grand Finale Participant
-- 🚀 Passionate about transaction-safe backend systems, leakage-aware ML pipelines, and problem solving
+## Run the portfolio locally
 
----
+Built with React, Vite and Tailwind CSS.
 
-## ✨ Features
-
-- ⚡ Modern responsive design
-- 🌙 Dark / Light mode toggle
-- 📱 Mobile-friendly navbar with toggle menu
-- 🏆 Achievements showcase
-- 💼 Projects section
-- 📄 Resume download
-- 🔗 Social links (GitHub, LinkedIn)
-- 📬 Contact section
-
----
-
-## 🛠️ Tech Stack
-
-- ⚛️ React (Vite)
-- 🎨 Tailwind CSS
-- 🧠 JavaScript (ES6+)
-- 🌐 HTML5 & CSS3
-
----
-
-## 📁 Website Sections
-
-- Hero / Landing Page
-- About Me
-- Skills
-- Achievements
-- Experience
-- Projects
-- Education
-- Contact
-- Footer
-
----
-
-## 🚀 Getting Started (Run Locally)
-
-### 1️⃣ Clone the repository
-
-```bash
+```sh
 git clone https://github.com/Saturu-Gojo/Portfolio.git
 cd Portfolio
+npm install
+npm run dev
+```
+
+Run `npm run build` for the production bundle.
